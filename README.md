@@ -22,4 +22,8 @@ V5.0: refreshed local vector icons, navigation, cards, forms and app icon. Exist
 
 V5.1: fresh IndexedDB connection for each read/write; retry only if transaction could not start. Existing database unchanged.
 
-V5.2: (1) Settings → Categories now has Delete. A category is blocked from deletion while any transaction, deleted-transaction (trash) entry, recurring entry or budget still uses it; "Other" can never be deleted. Built-in categories are hidden rather than erased, and re-saving a category with the same name brings it back. (2) Transactions list newest first by date; entries on the same date are ordered by creation time, so the latest entry is on top. Editing an entry keeps its position. Older entries without a creation time keep their original entry order. (3) New transactions default to the "Other" category for both income and expense. Cache version bumped to v52 so installed copies refresh. No existing data is changed; back up before updating.
+
+## Version 5.2 changes
+- Category manager now supports deleting built-in and custom categories (except the protected default `Other`). Existing transactions, deleted-entry history, and matching budgets are reassigned to `Other` so historical totals remain unchanged.
+- Transaction lists and trip history show the newest date first; entries on the same date show the most recently added first.
+- New income and expense entries default to the `Other` category.
